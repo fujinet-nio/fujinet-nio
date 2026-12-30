@@ -1,0 +1,49 @@
+=== debug ===
+PASS 64 integrated EPIO guard resets, stale tickets and old-page release decisions
+PASS read/write prerequisites, changed inputs, reset, ownership, no lanes
+delay   stable   owned outside   other    idle    wait
+Sample only
+    0        0       0       0       0       0       0
+    1        0       0       0       3     144       3
+    2        0       3       3       6     279       9
+    3        0       9       9       9     405      18
+    4        0      18      18      12     522      30
+    5        0      30      30      15     630      45
+    6        0      45      45      18     729      63
+    7        0      63      63      21     819      84
+    8        0      84      84      24     900     108
+With ideal GPIO0 rising-edge retention
+    0        0       0       0       0       0       0
+    1        0       0       0       0     144       0
+    2        0       3       3       3     279       3
+    3        0       9       9       9     405       9
+    4        0      18      18      18     522      18
+    5        0      30      30      30     630      30
+    6        0      45      45      45     729      45
+    7        0      63      63      63     819      63
+    8        0      84      84      84     900      84
+=== release ===
+PASS 64 integrated EPIO guard resets, stale tickets and old-page release decisions
+PASS read/write prerequisites, changed inputs, reset, ownership, no lanes
+delay   stable   owned outside   other    idle    wait
+Sample only
+    0        0       0       0       0       0       0
+    1        0       0       0       3     144       3
+    2        0       3       3       6     279       9
+    3        0       9       9       9     405      18
+    4        0      18      18      12     522      30
+    5        0      30      30      15     630      45
+    6        0      45      45      18     729      63
+    7        0      63      63      21     819      84
+    8        0      84      84      24     900     108
+With ideal GPIO0 rising-edge retention
+    0        0       0       0       0       0       0
+    1        0       0       0       0     144       0
+    2        0       3       3       3     279       3
+    3        0       9       9       9     405       9
+    4        0      18      18      18     522      18
+    5        0      30      30      30     630      30
+    6        0      45      45      45     729      45
+    7        0      63      63      63     819      63
+    8        0      84      84      84     900      84
+UNMET: delayed ACK stress. No hardware timing qualification.
