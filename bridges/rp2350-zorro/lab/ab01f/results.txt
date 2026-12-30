@@ -1,0 +1,42 @@
+=== debug ===
+Stable: 13824 schedules, 0 failures, latest ACK step 24
+PASS no ACK during 1024 steps without a data strobe
+Abort gap= 1 n=234 wrong-owned=21 outside=36 other-unowned=14 idle-pulse=9
+Abort gap= 2 n=234 wrong-owned=18 outside=33 other-unowned=8 idle-pulse=18
+Abort gap= 3 n=234 wrong-owned=15 outside=30 other-unowned=8 idle-pulse=27
+Abort gap= 4 n=234 wrong-owned=12 outside=27 other-unowned=8 idle-pulse=36
+Abort gap= 5 n=234 wrong-owned=9 outside=24 other-unowned=8 idle-pulse=45
+Abort gap= 6 n=234 wrong-owned=6 outside=18 other-unowned=8 idle-pulse=54
+Abort gap= 7 n=234 wrong-owned=3 outside=12 other-unowned=8 idle-pulse=63
+Abort gap= 8 n=234 wrong-owned=0 outside=6 other-unowned=8 idle-pulse=72
+Abort gap= 9 n=234 wrong-owned=0 outside=3 other-unowned=5 idle-pulse=72
+Abort gap=10 n=234 wrong-owned=0 outside=0 other-unowned=2 idle-pulse=72
+Abort gap=11 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=12 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=13 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=14 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=15 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=16 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Unmet pulse-count checks: 350
+Incorrect final wait state after abort: 161
+=== release ===
+Stable: 13824 schedules, 0 failures, latest ACK step 24
+PASS no ACK during 1024 steps without a data strobe
+Abort gap= 1 n=234 wrong-owned=21 outside=36 other-unowned=14 idle-pulse=9
+Abort gap= 2 n=234 wrong-owned=18 outside=33 other-unowned=8 idle-pulse=18
+Abort gap= 3 n=234 wrong-owned=15 outside=30 other-unowned=8 idle-pulse=27
+Abort gap= 4 n=234 wrong-owned=12 outside=27 other-unowned=8 idle-pulse=36
+Abort gap= 5 n=234 wrong-owned=9 outside=24 other-unowned=8 idle-pulse=45
+Abort gap= 6 n=234 wrong-owned=6 outside=18 other-unowned=8 idle-pulse=54
+Abort gap= 7 n=234 wrong-owned=3 outside=12 other-unowned=8 idle-pulse=63
+Abort gap= 8 n=234 wrong-owned=0 outside=6 other-unowned=8 idle-pulse=72
+Abort gap= 9 n=234 wrong-owned=0 outside=3 other-unowned=5 idle-pulse=72
+Abort gap=10 n=234 wrong-owned=0 outside=0 other-unowned=2 idle-pulse=72
+Abort gap=11 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=12 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=13 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=14 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=15 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Abort gap=16 n=234 wrong-owned=0 outside=0 other-unowned=0 idle-pulse=72
+Unmet pulse-count checks: 350
+Incorrect final wait state after abort: 161
