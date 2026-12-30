@@ -1,0 +1,13 @@
+=== debug ===
+PASS held reset, pending edge, interrupted assignment, shut-up and recovery
+PASS 256 page assignments, 7 supported, 249 rejected
+PASS 49 remaps including same base, 6272 old-address probes without rescan
+PASS repeated reset during cleanup and stale ticket rejection
+PASS 64 EPIO pin-triggered resets with delayed C service and rearm
+=== release ===
+PASS held reset, pending edge, interrupted assignment, shut-up and recovery
+PASS 256 page assignments, 7 supported, 249 rejected
+PASS 49 remaps including same base, 6272 old-address probes without rescan
+PASS repeated reset during cleanup and stale ticket rejection
+PASS 64 EPIO pin-triggered resets with delayed C service and rearm
+PASS logical lifecycle only. Reset delivery and physical bus service remain unverified.
