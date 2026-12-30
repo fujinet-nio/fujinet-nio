@@ -1,0 +1,59 @@
+=== debug ===
+PASS C policy: startup, pending edge, held reset, repeated service, stale work
+IRQ inhibit budget examples, NOT measured latency:
+   1000 ns total -> NTSC inside, PAL inside
+  10000 ns total -> NTSC inside, PAL inside
+  17000 ns total -> NTSC inside, PAL inside
+  18000 ns total -> NTSC late, PAL late
+  25000 ns total -> NTSC late, PAL late
+Short pulse sweep (observed PIO steps, offsets 2..17)
+width=   1 schedules=16 high_at_release=15 lost=1 last_high_step=1 rearm_transient=1
+width=   2 schedules=16 high_at_release= 1 lost=0 last_high_step=2 rearm_transient=1
+width=   3 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=   4 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=  16 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+Last failing width in 1..16 sweep: 2
+NTSC SM=125 MHz RESET=17.321 us
+width=2165 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2166 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+NTSC SM=150 MHz RESET=17.321 us
+width=2598 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2599 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+PAL SM=125 MHz RESET=17.480 us
+width=2185 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2186 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+PAL SM=150 MHz RESET=17.480 us
+width=2622 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2623 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+Reference-case violations: 0
+AB01c short-pulse requirement UNMET
+=== release ===
+PASS C policy: startup, pending edge, held reset, repeated service, stale work
+IRQ inhibit budget examples, NOT measured latency:
+   1000 ns total -> NTSC inside, PAL inside
+  10000 ns total -> NTSC inside, PAL inside
+  17000 ns total -> NTSC inside, PAL inside
+  18000 ns total -> NTSC late, PAL late
+  25000 ns total -> NTSC late, PAL late
+Short pulse sweep (observed PIO steps, offsets 2..17)
+width=   1 schedules=16 high_at_release=15 lost=1 last_high_step=1 rearm_transient=1
+width=   2 schedules=16 high_at_release= 1 lost=0 last_high_step=2 rearm_transient=1
+width=   3 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=   4 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=  16 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+Last failing width in 1..16 sweep: 2
+NTSC SM=125 MHz RESET=17.321 us
+width=2165 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2166 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+NTSC SM=150 MHz RESET=17.321 us
+width=2598 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2599 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+PAL SM=125 MHz RESET=17.480 us
+width=2185 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2186 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+PAL SM=150 MHz RESET=17.480 us
+width=2622 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+width=2623 schedules=16 high_at_release= 0 lost=0 last_high_step=2 rearm_transient=1
+Reference-case violations: 0
+AB01c short-pulse requirement UNMET
+Timing requirements UNMET. A500 timing and IRQ latency UNVERIFIED.
