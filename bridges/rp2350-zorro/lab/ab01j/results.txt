@@ -1,0 +1,43 @@
+00  5cec0830  mrrc p0, #0, r3, r12, c8
+04  4340      eors r3, r0
+06  1b02      lsls r3, r3, #8
+08  13d1      bne #38
+0a  8cea0103  eor.w r3, r12, r1
+0e  13f4e06f  tst.w r3, #1792
+12  0ed1      bne #28
+14  10ee1830  mrc p0, #0, r3, c0, c8, #0
+18  4340      eors r3, r0
+1a  1b02      lsls r3, r3, #8
+1c  09d1      bne #18
+1e  40ee1120  mcr p0, #2, r2, c0, c1, #0
+22  10ee1830  mrc p0, #0, r3, c0, c8, #0
+26  60ee1120  mcr p0, #3, r2, c0, c1, #0
+2a  db07      lsls r3, r3, #31
+2c  10ee1830  mrc p0, #0, r3, c0, c8, #0
+30  fbd5      bpl #-10
+32  7047      bx lr
+Checks: 48 pin flips, held request, rearm and repeated unowned pulses
+24 release offsets x 16 idle gaps x 3 successors = 1152 schedules per variant
+adjacent: 48 bytes, SET 11, high 1, shortest observed low 16 ticks
+  missed boundaries 72, by gap 1..4: 48 24 0 0
+  H replay: stale owned 6, same-address 3, idle SET 42
+  conditional 150 MHz high/low slack -0.73/+99.27 ns
+pad: 50 bytes, SET 11, high 2, shortest observed low 16 ticks
+  missed boundaries 72, by gap 1..4: 48 24 0 0
+  H replay: stale owned 6, same-address 3, idle SET 42
+  conditional 150 MHz high/low slack +5.93/+99.27 ns
+sample: 64 bytes, SET 11, high 2, shortest observed low 17 ticks
+  missed boundaries 75, by gap 1..4: 48 24 3 0
+  H replay: stale owned 6, same-address 3, idle SET 42
+  conditional 150 MHz high/low slack +5.93/+105.93 ns
+steady: 52 bytes, SET 11, high 2, shortest observed low 16 ticks
+  missed boundaries 72, by gap 1..4: 48 24 0 0
+  H replay: stale owned 6, same-address 3, idle SET 42
+  conditional 150 MHz high/low slack +5.93/+99.27 ns
+  release during high (tick 12): 0 missed of 48
+  gaps >=3 ticks: 0 missed of 1008
+Steady vs adjacent: 48 recovered, 48 newly missed
+  recovered example: /AS high at tick 12 for 1 tick(s)
+  newly missed example: /AS high at tick 13 for 1 tick(s)
+UNVERIFIED physical pulse width, CPU timing and host gaps
+UNMET steady variant
