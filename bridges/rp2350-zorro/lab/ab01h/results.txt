@@ -1,0 +1,63 @@
+Full sample only 30 bytes
+00  5cec0830  mrrc p0, #0, r3, r12, c8
+04  4340      eors r3, r0
+06  1b02      lsls r3, r3, #8
+08  08d1      bne #16
+0a  8cea0103  eor.w r3, r12, r1
+0e  13f4e06f  tst.w r3, #1792
+12  03d1      bne #6
+14  40ee1120  mcr p0, #2, r2, c0, c1, #0
+18  60ee1120  mcr p0, #3, r2, c0, c1, #0
+1c  7047      bx lr
+PASS 48 single-bit checks. Read ticks [0] SET 7 CLR 8
+Gap   cancelled   idle   wrong E9 ACK
+  1           0      1              6
+  2           0      2              5
+  3           0      3              4
+  4           0      4              3
+  5           0      5              2
+  6           0      6              1
+  7           0      7              0
+  8           0      7              0
+  9           0      7              0
+ 10           0      7              0
+ 11           0      7              0
+ 12           0      7              0
+125 MHz hypothetical one-cycle ticks: last low read to SET 56.00 ns, remainder of 150 ns 94.00 ns
+150 MHz hypothetical one-cycle ticks: last low read to SET 46.67 ns, remainder of 150 ns 103.33 ns
+Late low-bank recheck 40 bytes
+00  5cec0830  mrrc p0, #0, r3, r12, c8
+04  4340      eors r3, r0
+06  1b02      lsls r3, r3, #8
+08  0dd1      bne #26
+0a  8cea0103  eor.w r3, r12, r1
+0e  13f4e06f  tst.w r3, #1792
+12  08d1      bne #16
+14  10ee1830  mrc p0, #0, r3, c0, c8, #0
+18  4340      eors r3, r0
+1a  1b02      lsls r3, r3, #8
+1c  03d1      bne #6
+1e  40ee1120  mcr p0, #2, r2, c0, c1, #0
+22  60ee1120  mcr p0, #3, r2, c0, c1, #0
+26  7047      bx lr
+PASS 48 single-bit checks. Read ticks [0, 7] SET 11 CLR 12
+Gap   cancelled   idle   wrong E9 ACK
+  1           7      1              3
+  2           7      2              2
+  3           7      3              1
+  4           7      4              0
+  5           7      4              0
+  6           7      4              0
+  7           7      4              0
+  8           7      4              0
+  9           7      4              0
+ 10           7      4              0
+ 11           7      4              0
+ 12           7      4              0
+FAIL stale SET same address, changed direction
+FAIL stale SET same address, changed lanes
+FAIL stale SET identical replacement
+125 MHz hypothetical one-cycle ticks: last low read to SET 32.00 ns, remainder of 150 ns 118.00 ns
+150 MHz hypothetical one-cycle ticks: last low read to SET 26.67 ns, remainder of 150 ns 123.33 ns
+UNVERIFIED physical timing and ACK pulse width
+UNMET late-check variant has 9 stale SET cases
